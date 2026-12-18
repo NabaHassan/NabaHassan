@@ -28,6 +28,7 @@ My work spans **Flutter app development**, **web technologies**, and **artificia
 |---------|-------------|----------|------|
 | **Denti** | Offline AI dental medication assistant | Python | [Repo](https://github.com/NabaHassan/Denti) |
 | **Medical Chatbot** | RAG-based chatbot for medicine-related questions | HTML | [Repo](https://github.com/NabaHassan/med-chatbot) |
+| **Raabta — AI Receptionist Platform** | AI phone agent platform with Urdu, Roman Urdu, and English support, lead capture, call analytics, and an operator dashboard | TypeScript | [Repo](https://github.com/NabaHassan/raabta-platform) · [Live Demo](https://getraabta.vercel.app/#demo) |
 | **RAG Software Books** | Retrieval-Augmented Generation system for software books | Jupyter | [Repo](https://github.com/NabaHassan/RAG_Software_Books) |
 
 ### Machine Learning & Data Analysis
